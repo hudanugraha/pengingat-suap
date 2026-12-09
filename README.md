@@ -5,6 +5,24 @@ Setiap beberapa menit muncul popup di atas aplikasi lain (misalnya YouTube) yang
 menutupi layar dan menjeda video. Popup baru hilang setelah tombol **SUDAH DISUAP**
 ditekan, lalu video lanjut lagi.
 
+## Tampilan
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/pengaturan.png" width="240" alt="Layar pengaturan"></td>
+    <td align="center"><img src="docs/popup.png" width="240" alt="Popup pengingat di atas video"></td>
+    <td align="center"><img src="docs/pin.png" width="240" alt="Dialog PIN untuk berhenti"></td>
+  </tr>
+  <tr>
+    <td align="center">Pengaturan</td>
+    <td align="center">Popup pengingat</td>
+    <td align="center">PIN untuk berhenti</td>
+  </tr>
+</table>
+
+<sub>Gambar di atas adalah ilustrasi tampilan aplikasi, bukan tangkapan layar langsung dari HP.
+Popup ditampilkan tanpa animasi, sesuai isi repositori ini.</sub>
+
 ## Fitur
 
 - Interval pengingat 15 detik sampai 10 menit (naik/turun per 15 detik).
