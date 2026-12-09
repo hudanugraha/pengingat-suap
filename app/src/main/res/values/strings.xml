@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pengingat Suap</string>
+    <string name="title">Pengingat makan</string>
+    <string name="remind_every">Ingatkan setiap</string>
+    <string name="pause_video">Jeda video otomatis</string>
+    <string name="sound_vibrate">Bunyi dan getar</string>
+    <string name="today_count">Suapan hari ini</string>
+    <string name="start">Mulai makan</string>
+    <string name="stop">Selesai makan</string>
+    <string name="running_hint">Pengingat sedang berjalan. Silakan buka YouTube.</string>
+    <string name="popup_title">Waktunya suap</string>
+    <string name="popup_body">Video dijeda dulu, ya. Ayo makan satu suap.</string>
+    <string name="popup_button">SUDAH DISUAP</string>
+    <string name="notif_title">Pengingat makan aktif</string>
+    <string name="notif_stop">Berhenti</string>
+    <string name="channel_name">Pengingat berjalan</string>
+    <string name="pin_title">Masukkan PIN</string>
+    <string name="pin_message">Pengingat hanya bisa dihentikan oleh orang tua.</string>
+    <string name="pin_hint">PIN</string>
+    <string name="pin_wrong">PIN salah</string>
+    <string name="pin_cancel">Batal</string>
+    <string name="need_overlay">Izinkan \"Tampilkan di atas aplikasi lain\" untuk Pengingat Suap, lalu kembali ke sini.</string>
+</resources>

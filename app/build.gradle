@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.keluarga.pengingatsuap'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.keluarga.pengingatsuap'
+        minSdk 28
+        targetSdk 36
+        versionCode 5
+        versionName '1.4'
+    }
+
+    buildTypes {
+        release {
+            // Membuang kode library yang tidak terpakai supaya APK kecil.
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Ditandatangani dengan kunci debug supaya APK bisa langsung dipasang.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Pemutar animasi Lottie (JSON) dari Airbnb.
+    implementation 'com.airbnb.android:lottie:6.6.0'
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#639922</color>
+    <color name="red">#C0392B</color>
+    <color name="text">#2C2C2A</color>
+    <color name="text_muted">#5F5E5A</color>
+    <color name="card">#F1EFE8</color>
+    <color name="bg">#FFFFFF</color>
+    <color name="popup_bg">#FAEEDA</color>
+    <color name="popup_title">#633806</color>
+    <color name="popup_body">#854F0B</color>
+    <color name="scrim">#B3000000</color>
+</resources>

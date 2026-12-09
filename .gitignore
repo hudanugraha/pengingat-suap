@@ -1,0 +1,12 @@
+﻿build/
+.gradle/
+.tmp/
+.idea/
+*.iml
+local.properties
+*.apk
+
+# Animasi tidak ikut dipublikasikan karena hak ciptanya milik pembuat masing-masing.
+animasi/
+app/src/main/assets/animasi/*
+!app/src/main/assets/animasi/.gitkeep
